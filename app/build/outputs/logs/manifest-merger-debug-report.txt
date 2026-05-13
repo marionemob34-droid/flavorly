@@ -1,0 +1,652 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:2:1-22:12
+INJECTED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:2:1-22:12
+INJECTED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:2:1-22:12
+INJECTED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:2:1-22:12
+MERGED from [androidx.navigation:navigation-common:2.8.5] /home/emobilis/.gradle/caches/9.0.0/transforms/2761b3fb83b64d08040205c9b215fe53/transformed/navigation-common-2.8.5/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] /home/emobilis/.gradle/caches/9.0.0/transforms/484a096b250a472d99fc15bd0c6af086/transformed/navigation-runtime-2.8.5/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] /home/emobilis/.gradle/caches/9.0.0/transforms/c0fb67b03a2fc341b6d2732a05bac1d0/transformed/navigation-common-ktx-2.8.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] /home/emobilis/.gradle/caches/9.0.0/transforms/dbe200562a99ff014b049f4b7383cd27/transformed/navigation-runtime-ktx-2.8.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.5] /home/emobilis/.gradle/caches/9.0.0/transforms/ea33c98d4efe5b028f5a225d1f52690c/transformed/navigation-compose-2.8.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/f5028dc58bc6c6eb37edefefda49c001/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:17:1-75:12
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f907d8d726095506a47e0f4d56181888/transformed/firebase-database-21.0.0/AndroidManifest.xml:15:1-38:12
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/67a18c1dd7e446628e216f5135a1e805/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:17:1-44:12
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /home/emobilis/.gradle/caches/9.0.0/transforms/bc45a243dff2a9bda9e13fdd603cd627/transformed/play-services-auth-20.7.0/AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /home/emobilis/.gradle/caches/9.0.0/transforms/981ddad776a9b16f112e830578fa46ac/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] /home/emobilis/.gradle/caches/9.0.0/transforms/93e2d32738d690dd492a99ae77627a94/transformed/recaptcha-18.5.1/AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.play:integrity:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3e29bf14b4125e6eaf0f875ed0ec12b3/transformed/integrity-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f1a9082a2468c352de818bcce4054d05/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/5f04da818e757588d15d17d58817e7dc/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/6b75abea3826a5f9ac24416691b936e7/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] /home/emobilis/.gradle/caches/9.0.0/transforms/382e081a07978f860bd9ac8b678647be/transformed/firebase-database-collection-18.0.1/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/59173e9c415425a6fa8278d8145fd321/transformed/play-services-fido-20.1.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] /home/emobilis/.gradle/caches/9.0.0/transforms/06b45f59a02e2a9154482e875a822e38/transformed/play-services-auth-base-18.0.4/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/8551d97424fe43effe1de01ad8125c22/transformed/play-services-base-18.1.0/AndroidManifest.xml:16:1-24:12
+MERGED from [androidx.compose.material:material-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/8496577d7547100e5e09305d2fd1f501/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/1516c2fd2e7b4e3a8fd1e85a4112384a/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/9ea1de6b184db68bdc0be532f8b6df1b/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/3e32bf3b7ba9bc3574ff60c708a058c5/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/7d16b46a7b98fbe461ba6320fdd2ec81/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/ed17967ededbc80b7246f753ee0e3827/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/d96592574c5e6f351140bfd4f1fde92a/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/9dd081d6a12682fedd5901f6e2f4f18b/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/31feb67e84cfa584af1d3603a0e0e8d4/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/a6b19c9f69cbcfe48e523f6eecac4156/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/cd04ea81a70d4d6dd9a7b7fbd94bdd2b/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/ed989927a6b116990692593926ec7ae0/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/12df8db076792acbe0d8472cb7557f6f/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/a9d93dcbf44664ea33a2638ab8fb0304/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/emobilis/.gradle/caches/9.0.0/transforms/dc27c43e6a418d0dbc8c1767f619a065/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/emobilis/.gradle/caches/9.0.0/transforms/3182bef97b7654149384c02f1050a440/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/978700cb5a7bf83dd50032ff41907525/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3308d9201bed557ea78fee037e3824ac/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/23c39c190e94a8540862cd3441735947/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/b1a947ea362f8acaf4a83bbd5ff71138/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/2b631ecb31c47389e44a30b5a1a4a7a8/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/5f162bec91d564a857d9c7e2a419185a/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/fdc271415c7d4f14ef4470af2c25a063/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/a3a9fe3caa033d20319fd23657c9f952/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/emobilis/.gradle/caches/9.0.0/transforms/dd11ad252e6f561fac8163ac921b4519/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/emobilis/.gradle/caches/9.0.0/transforms/2e02b918423fd8d7a35bfb3270eb0589/transformed/play-services-basement-18.4.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/850cfc6453a7f45571206b4ed3a66100/transformed/fragment-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/f052ed056d041d8a4054d4b6b1359e9f/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/9401db7ade3a1bae5789ce1b783afe6d/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/963b7b1ab78632d6709aeb58993dfbea/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/17a4a1c3d9a63ca8d90ab7dcf60f4981/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/515c0a851f0c206a9e34ac20032d3e82/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/6796f3649d57c48e77c3b088ac892748/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/666c7a396ff6995ffef8b1e3b9794cdc/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/9ed2df84303173062980a25903a7a504/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/096c50047eea9ebb8fed7007be78c705/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/50d29e1e4554f22606bf7a9600388ecc/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/e8aee7de9345169b9296c2ff625f72b9/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/8d8bd3ca71a2dbc10714207bdd0c5637/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity-compose:1.9.3] /home/emobilis/.gradle/caches/9.0.0/transforms/a7400bc26766350937bb8bf75b024bab/transformed/activity-compose-1.9.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.9.3] /home/emobilis/.gradle/caches/9.0.0/transforms/536a75e65c45e05fab53220abb35970f/transformed/activity-ktx-1.9.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.9.3] /home/emobilis/.gradle/caches/9.0.0/transforms/de2ac336ffbc820ac7556dedb3fdee5e/transformed/activity-1.9.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.browser:browser:1.4.0] /home/emobilis/.gradle/caches/9.0.0/transforms/9bc6b7123996105c8c9e47c0f8ef48bf/transformed/browser-1.4.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/06b85a15477edbb193a634aa12b2030c/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/emobilis/.gradle/caches/9.0.0/transforms/93052bf213bd537c7d788221f6b621ae/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/c7d6180f9152429f62410950449d55a2/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3565614b1a684a095c92c58d7aef830b/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/41781e326b34a07308a5eaf1292490be/transformed/core-1.15.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/38d5df8db704641ae34fdd6a623461c9/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/e13d7d25f3c3961f52f5fe6aca8ff8cf/transformed/core-ktx-1.15.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/58f78f88e1f2dfb1405f6b880ff34a20/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/emobilis/.gradle/caches/9.0.0/transforms/ac1d60e58ba49f182cd90ab80520269f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /home/emobilis/.gradle/caches/9.0.0/transforms/9cf9bc36275089d03ea88eef4a533198/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/emobilis/.gradle/caches/9.0.0/transforms/30654a3c529189fe98875f9bc12429f3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b11b81d323f3f85f7c1c8855f2ce0d8d/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:18.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/80379f7d4bb9fb9a10183a895c508fd9/transformed/firebase-components-18.0.0/AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/emobilis/.gradle/caches/9.0.0/transforms/6c4136cbc286c6a186a3c9f8cee31187/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/emobilis/.gradle/caches/9.0.0/transforms/2ddb951ef915009c09078a9a320bda74/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/26aff46629109e1828d620f68a1382bb/transformed/googleid-1.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.play:core-common:2.0.3] /home/emobilis/.gradle/caches/9.0.0/transforms/da98f551ca2e37ffc9d917e0a727f80b/transformed/core-common-2.0.3/AndroidManifest.xml:2:1-21:12
+	package
+		INJECTED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:2:11-69
+application
+ADDED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:4:5-20:19
+INJECTED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:4:5-20:19
+MERGED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f907d8d726095506a47e0f4d56181888/transformed/firebase-database-21.0.0/AndroidManifest.xml:25:5-36:19
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f907d8d726095506a47e0f4d56181888/transformed/firebase-database-21.0.0/AndroidManifest.xml:25:5-36:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:23:5-42:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:23:5-42:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /home/emobilis/.gradle/caches/9.0.0/transforms/bc45a243dff2a9bda9e13fdd603cd627/transformed/play-services-auth-20.7.0/AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /home/emobilis/.gradle/caches/9.0.0/transforms/bc45a243dff2a9bda9e13fdd603cd627/transformed/play-services-auth-20.7.0/AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.play:integrity:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3e29bf14b4125e6eaf0f875ed0ec12b3/transformed/integrity-1.3.0/AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3e29bf14b4125e6eaf0f875ed0ec12b3/transformed/integrity-1.3.0/AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f1a9082a2468c352de818bcce4054d05/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f1a9082a2468c352de818bcce4054d05/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/5f04da818e757588d15d17d58817e7dc/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/5f04da818e757588d15d17d58817e7dc/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/6b75abea3826a5f9ac24416691b936e7/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:21:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/6b75abea3826a5f9ac24416691b936e7/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:21:5-20
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/59173e9c415425a6fa8278d8145fd321/transformed/play-services-fido-20.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/59173e9c415425a6fa8278d8145fd321/transformed/play-services-fido-20.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/8551d97424fe43effe1de01ad8125c22/transformed/play-services-base-18.1.0/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/8551d97424fe43effe1de01ad8125c22/transformed/play-services-base-18.1.0/AndroidManifest.xml:19:5-23:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3308d9201bed557ea78fee037e3824ac/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3308d9201bed557ea78fee037e3824ac/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/23c39c190e94a8540862cd3441735947/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/23c39c190e94a8540862cd3441735947/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/emobilis/.gradle/caches/9.0.0/transforms/dd11ad252e6f561fac8163ac921b4519/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/emobilis/.gradle/caches/9.0.0/transforms/dd11ad252e6f561fac8163ac921b4519/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/emobilis/.gradle/caches/9.0.0/transforms/2e02b918423fd8d7a35bfb3270eb0589/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/emobilis/.gradle/caches/9.0.0/transforms/2e02b918423fd8d7a35bfb3270eb0589/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/e8aee7de9345169b9296c2ff625f72b9/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/e8aee7de9345169b9296c2ff625f72b9/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/8d8bd3ca71a2dbc10714207bdd0c5637/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/8d8bd3ca71a2dbc10714207bdd0c5637/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.core:core:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/41781e326b34a07308a5eaf1292490be/transformed/core-1.15.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/41781e326b34a07308a5eaf1292490be/transformed/core-1.15.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/emobilis/.gradle/caches/9.0.0/transforms/ac1d60e58ba49f182cd90ab80520269f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/emobilis/.gradle/caches/9.0.0/transforms/ac1d60e58ba49f182cd90ab80520269f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/emobilis/.gradle/caches/9.0.0/transforms/30654a3c529189fe98875f9bc12429f3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/emobilis/.gradle/caches/9.0.0/transforms/30654a3c529189fe98875f9bc12429f3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [com.google.android.play:core-common:2.0.3] /home/emobilis/.gradle/caches/9.0.0/transforms/da98f551ca2e37ffc9d917e0a727f80b/transformed/core-common-2.0.3/AndroidManifest.xml:11:5-19:19
+MERGED from [com.google.android.play:core-common:2.0.3] /home/emobilis/.gradle/caches/9.0.0/transforms/da98f551ca2e37ffc9d917e0a727f80b/transformed/core-common-2.0.3/AndroidManifest.xml:11:5-19:19
+	android:extractNativeLibs
+		INJECTED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/41781e326b34a07308a5eaf1292490be/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:7:9-35
+	android:label
+		ADDED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:6:9-41
+	android:allowBackup
+		ADDED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:5:9-35
+	android:theme
+		ADDED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:8:9-46
+activity#com.jonathan.flavorly.MainActivity
+ADDED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:10:9-18:20
+	android:windowSoftInputMode
+		ADDED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:13:13-55
+	android:exported
+		ADDED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:12:13-36
+	android:name
+		ADDED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:11:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:14:13-17:29
+action#android.intent.action.MAIN
+ADDED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:15:17-69
+	android:name
+		ADDED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:15:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:16:17-77
+	android:name
+		ADDED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml:16:27-74
+uses-sdk
+INJECTED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml
+INJECTED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-common:2.8.5] /home/emobilis/.gradle/caches/9.0.0/transforms/2761b3fb83b64d08040205c9b215fe53/transformed/navigation-common-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.5] /home/emobilis/.gradle/caches/9.0.0/transforms/2761b3fb83b64d08040205c9b215fe53/transformed/navigation-common-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] /home/emobilis/.gradle/caches/9.0.0/transforms/484a096b250a472d99fc15bd0c6af086/transformed/navigation-runtime-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] /home/emobilis/.gradle/caches/9.0.0/transforms/484a096b250a472d99fc15bd0c6af086/transformed/navigation-runtime-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] /home/emobilis/.gradle/caches/9.0.0/transforms/c0fb67b03a2fc341b6d2732a05bac1d0/transformed/navigation-common-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] /home/emobilis/.gradle/caches/9.0.0/transforms/c0fb67b03a2fc341b6d2732a05bac1d0/transformed/navigation-common-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] /home/emobilis/.gradle/caches/9.0.0/transforms/dbe200562a99ff014b049f4b7383cd27/transformed/navigation-runtime-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] /home/emobilis/.gradle/caches/9.0.0/transforms/dbe200562a99ff014b049f4b7383cd27/transformed/navigation-runtime-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.5] /home/emobilis/.gradle/caches/9.0.0/transforms/ea33c98d4efe5b028f5a225d1f52690c/transformed/navigation-compose-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.5] /home/emobilis/.gradle/caches/9.0.0/transforms/ea33c98d4efe5b028f5a225d1f52690c/transformed/navigation-compose-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/f5028dc58bc6c6eb37edefefda49c001/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/f5028dc58bc6c6eb37edefefda49c001/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f907d8d726095506a47e0f4d56181888/transformed/firebase-database-21.0.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f907d8d726095506a47e0f4d56181888/transformed/firebase-database-21.0.0/AndroidManifest.xml:18:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/67a18c1dd7e446628e216f5135a1e805/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/67a18c1dd7e446628e216f5135a1e805/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /home/emobilis/.gradle/caches/9.0.0/transforms/bc45a243dff2a9bda9e13fdd603cd627/transformed/play-services-auth-20.7.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /home/emobilis/.gradle/caches/9.0.0/transforms/bc45a243dff2a9bda9e13fdd603cd627/transformed/play-services-auth-20.7.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /home/emobilis/.gradle/caches/9.0.0/transforms/981ddad776a9b16f112e830578fa46ac/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /home/emobilis/.gradle/caches/9.0.0/transforms/981ddad776a9b16f112e830578fa46ac/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] /home/emobilis/.gradle/caches/9.0.0/transforms/93e2d32738d690dd492a99ae77627a94/transformed/recaptcha-18.5.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] /home/emobilis/.gradle/caches/9.0.0/transforms/93e2d32738d690dd492a99ae77627a94/transformed/recaptcha-18.5.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3e29bf14b4125e6eaf0f875ed0ec12b3/transformed/integrity-1.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3e29bf14b4125e6eaf0f875ed0ec12b3/transformed/integrity-1.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f1a9082a2468c352de818bcce4054d05/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f1a9082a2468c352de818bcce4054d05/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/5f04da818e757588d15d17d58817e7dc/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/5f04da818e757588d15d17d58817e7dc/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/6b75abea3826a5f9ac24416691b936e7/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/6b75abea3826a5f9ac24416691b936e7/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] /home/emobilis/.gradle/caches/9.0.0/transforms/382e081a07978f860bd9ac8b678647be/transformed/firebase-database-collection-18.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] /home/emobilis/.gradle/caches/9.0.0/transforms/382e081a07978f860bd9ac8b678647be/transformed/firebase-database-collection-18.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/59173e9c415425a6fa8278d8145fd321/transformed/play-services-fido-20.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/59173e9c415425a6fa8278d8145fd321/transformed/play-services-fido-20.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] /home/emobilis/.gradle/caches/9.0.0/transforms/06b45f59a02e2a9154482e875a822e38/transformed/play-services-auth-base-18.0.4/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] /home/emobilis/.gradle/caches/9.0.0/transforms/06b45f59a02e2a9154482e875a822e38/transformed/play-services-auth-base-18.0.4/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/8551d97424fe43effe1de01ad8125c22/transformed/play-services-base-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/8551d97424fe43effe1de01ad8125c22/transformed/play-services-base-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.compose.material:material-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/8496577d7547100e5e09305d2fd1f501/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/8496577d7547100e5e09305d2fd1f501/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/1516c2fd2e7b4e3a8fd1e85a4112384a/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/1516c2fd2e7b4e3a8fd1e85a4112384a/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/9ea1de6b184db68bdc0be532f8b6df1b/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/9ea1de6b184db68bdc0be532f8b6df1b/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/3e32bf3b7ba9bc3574ff60c708a058c5/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/3e32bf3b7ba9bc3574ff60c708a058c5/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/7d16b46a7b98fbe461ba6320fdd2ec81/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/7d16b46a7b98fbe461ba6320fdd2ec81/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/ed17967ededbc80b7246f753ee0e3827/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/ed17967ededbc80b7246f753ee0e3827/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/d96592574c5e6f351140bfd4f1fde92a/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/d96592574c5e6f351140bfd4f1fde92a/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/9dd081d6a12682fedd5901f6e2f4f18b/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/9dd081d6a12682fedd5901f6e2f4f18b/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/31feb67e84cfa584af1d3603a0e0e8d4/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/31feb67e84cfa584af1d3603a0e0e8d4/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/a6b19c9f69cbcfe48e523f6eecac4156/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/a6b19c9f69cbcfe48e523f6eecac4156/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/cd04ea81a70d4d6dd9a7b7fbd94bdd2b/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/cd04ea81a70d4d6dd9a7b7fbd94bdd2b/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/ed989927a6b116990692593926ec7ae0/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/ed989927a6b116990692593926ec7ae0/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/12df8db076792acbe0d8472cb7557f6f/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/12df8db076792acbe0d8472cb7557f6f/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/a9d93dcbf44664ea33a2638ab8fb0304/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/a9d93dcbf44664ea33a2638ab8fb0304/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/emobilis/.gradle/caches/9.0.0/transforms/dc27c43e6a418d0dbc8c1767f619a065/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/emobilis/.gradle/caches/9.0.0/transforms/dc27c43e6a418d0dbc8c1767f619a065/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/emobilis/.gradle/caches/9.0.0/transforms/3182bef97b7654149384c02f1050a440/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/emobilis/.gradle/caches/9.0.0/transforms/3182bef97b7654149384c02f1050a440/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/978700cb5a7bf83dd50032ff41907525/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/978700cb5a7bf83dd50032ff41907525/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3308d9201bed557ea78fee037e3824ac/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3308d9201bed557ea78fee037e3824ac/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/23c39c190e94a8540862cd3441735947/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/23c39c190e94a8540862cd3441735947/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/b1a947ea362f8acaf4a83bbd5ff71138/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/b1a947ea362f8acaf4a83bbd5ff71138/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/2b631ecb31c47389e44a30b5a1a4a7a8/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/2b631ecb31c47389e44a30b5a1a4a7a8/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/5f162bec91d564a857d9c7e2a419185a/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/5f162bec91d564a857d9c7e2a419185a/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/fdc271415c7d4f14ef4470af2c25a063/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/fdc271415c7d4f14ef4470af2c25a063/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/a3a9fe3caa033d20319fd23657c9f952/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/a3a9fe3caa033d20319fd23657c9f952/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/emobilis/.gradle/caches/9.0.0/transforms/dd11ad252e6f561fac8163ac921b4519/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/emobilis/.gradle/caches/9.0.0/transforms/dd11ad252e6f561fac8163ac921b4519/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/emobilis/.gradle/caches/9.0.0/transforms/2e02b918423fd8d7a35bfb3270eb0589/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/emobilis/.gradle/caches/9.0.0/transforms/2e02b918423fd8d7a35bfb3270eb0589/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/850cfc6453a7f45571206b4ed3a66100/transformed/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/850cfc6453a7f45571206b4ed3a66100/transformed/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/f052ed056d041d8a4054d4b6b1359e9f/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/f052ed056d041d8a4054d4b6b1359e9f/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/9401db7ade3a1bae5789ce1b783afe6d/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/9401db7ade3a1bae5789ce1b783afe6d/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/963b7b1ab78632d6709aeb58993dfbea/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/963b7b1ab78632d6709aeb58993dfbea/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/17a4a1c3d9a63ca8d90ab7dcf60f4981/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/17a4a1c3d9a63ca8d90ab7dcf60f4981/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/515c0a851f0c206a9e34ac20032d3e82/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/515c0a851f0c206a9e34ac20032d3e82/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/6796f3649d57c48e77c3b088ac892748/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/6796f3649d57c48e77c3b088ac892748/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/666c7a396ff6995ffef8b1e3b9794cdc/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/666c7a396ff6995ffef8b1e3b9794cdc/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/9ed2df84303173062980a25903a7a504/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/9ed2df84303173062980a25903a7a504/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/096c50047eea9ebb8fed7007be78c705/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/096c50047eea9ebb8fed7007be78c705/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/50d29e1e4554f22606bf7a9600388ecc/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/50d29e1e4554f22606bf7a9600388ecc/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/e8aee7de9345169b9296c2ff625f72b9/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/e8aee7de9345169b9296c2ff625f72b9/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/8d8bd3ca71a2dbc10714207bdd0c5637/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/8d8bd3ca71a2dbc10714207bdd0c5637/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] /home/emobilis/.gradle/caches/9.0.0/transforms/a7400bc26766350937bb8bf75b024bab/transformed/activity-compose-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] /home/emobilis/.gradle/caches/9.0.0/transforms/a7400bc26766350937bb8bf75b024bab/transformed/activity-compose-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] /home/emobilis/.gradle/caches/9.0.0/transforms/536a75e65c45e05fab53220abb35970f/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] /home/emobilis/.gradle/caches/9.0.0/transforms/536a75e65c45e05fab53220abb35970f/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.9.3] /home/emobilis/.gradle/caches/9.0.0/transforms/de2ac336ffbc820ac7556dedb3fdee5e/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.3] /home/emobilis/.gradle/caches/9.0.0/transforms/de2ac336ffbc820ac7556dedb3fdee5e/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.browser:browser:1.4.0] /home/emobilis/.gradle/caches/9.0.0/transforms/9bc6b7123996105c8c9e47c0f8ef48bf/transformed/browser-1.4.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] /home/emobilis/.gradle/caches/9.0.0/transforms/9bc6b7123996105c8c9e47c0f8ef48bf/transformed/browser-1.4.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/06b85a15477edbb193a634aa12b2030c/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/06b85a15477edbb193a634aa12b2030c/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/emobilis/.gradle/caches/9.0.0/transforms/93052bf213bd537c7d788221f6b621ae/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/emobilis/.gradle/caches/9.0.0/transforms/93052bf213bd537c7d788221f6b621ae/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/c7d6180f9152429f62410950449d55a2/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/c7d6180f9152429f62410950449d55a2/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3565614b1a684a095c92c58d7aef830b/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3565614b1a684a095c92c58d7aef830b/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/41781e326b34a07308a5eaf1292490be/transformed/core-1.15.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/41781e326b34a07308a5eaf1292490be/transformed/core-1.15.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/38d5df8db704641ae34fdd6a623461c9/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/38d5df8db704641ae34fdd6a623461c9/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/e13d7d25f3c3961f52f5fe6aca8ff8cf/transformed/core-ktx-1.15.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/e13d7d25f3c3961f52f5fe6aca8ff8cf/transformed/core-ktx-1.15.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/58f78f88e1f2dfb1405f6b880ff34a20/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/58f78f88e1f2dfb1405f6b880ff34a20/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/emobilis/.gradle/caches/9.0.0/transforms/ac1d60e58ba49f182cd90ab80520269f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/emobilis/.gradle/caches/9.0.0/transforms/ac1d60e58ba49f182cd90ab80520269f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /home/emobilis/.gradle/caches/9.0.0/transforms/9cf9bc36275089d03ea88eef4a533198/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /home/emobilis/.gradle/caches/9.0.0/transforms/9cf9bc36275089d03ea88eef4a533198/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/emobilis/.gradle/caches/9.0.0/transforms/30654a3c529189fe98875f9bc12429f3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/emobilis/.gradle/caches/9.0.0/transforms/30654a3c529189fe98875f9bc12429f3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b11b81d323f3f85f7c1c8855f2ce0d8d/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b11b81d323f3f85f7c1c8855f2ce0d8d/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/80379f7d4bb9fb9a10183a895c508fd9/transformed/firebase-components-18.0.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/80379f7d4bb9fb9a10183a895c508fd9/transformed/firebase-components-18.0.0/AndroidManifest.xml:18:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/emobilis/.gradle/caches/9.0.0/transforms/6c4136cbc286c6a186a3c9f8cee31187/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/emobilis/.gradle/caches/9.0.0/transforms/6c4136cbc286c6a186a3c9f8cee31187/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/emobilis/.gradle/caches/9.0.0/transforms/2ddb951ef915009c09078a9a320bda74/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/emobilis/.gradle/caches/9.0.0/transforms/2ddb951ef915009c09078a9a320bda74/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/26aff46629109e1828d620f68a1382bb/transformed/googleid-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/26aff46629109e1828d620f68a1382bb/transformed/googleid-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:core-common:2.0.3] /home/emobilis/.gradle/caches/9.0.0/transforms/da98f551ca2e37ffc9d917e0a727f80b/transformed/core-common-2.0.3/AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:core-common:2.0.3] /home/emobilis/.gradle/caches/9.0.0/transforms/da98f551ca2e37ffc9d917e0a727f80b/transformed/core-common-2.0.3/AndroidManifest.xml:7:5-9:41
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:23:9-148
+	android:targetSdkVersion
+		INJECTED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/emobilis/Videos/flavorly/app/src/main/AndroidManifest.xml
+uses-permission#android.permission.INTERNET
+ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f907d8d726095506a47e0f4d56181888/transformed/firebase-database-21.0.0/AndroidManifest.xml:23:5-67
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f907d8d726095506a47e0f4d56181888/transformed/firebase-database-21.0.0/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] /home/emobilis/.gradle/caches/9.0.0/transforms/93e2d32738d690dd492a99ae77627a94/transformed/recaptcha-18.5.1/AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] /home/emobilis/.gradle/caches/9.0.0/transforms/93e2d32738d690dd492a99ae77627a94/transformed/recaptcha-18.5.1/AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:25:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f907d8d726095506a47e0f4d56181888/transformed/firebase-database-21.0.0/AndroidManifest.xml:22:5-79
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f907d8d726095506a47e0f4d56181888/transformed/firebase-database-21.0.0/AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] /home/emobilis/.gradle/caches/9.0.0/transforms/93e2d32738d690dd492a99ae77627a94/transformed/recaptcha-18.5.1/AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.5.1] /home/emobilis/.gradle/caches/9.0.0/transforms/93e2d32738d690dd492a99ae77627a94/transformed/recaptcha-18.5.1/AndroidManifest.xml:8:5-79
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:26:22-76
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:35:13-45:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:36:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:38:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:39:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:39:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:41:17-44:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:43:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:42:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:44:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:53:13-63:29
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f907d8d726095506a47e0f4d56181888/transformed/firebase-database-21.0.0/AndroidManifest.xml:26:9-35:19
+MERGED from [com.google.firebase:firebase-database:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f907d8d726095506a47e0f4d56181888/transformed/firebase-database-21.0.0/AndroidManifest.xml:26:9-35:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/5f04da818e757588d15d17d58817e7dc/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/5f04da818e757588d15d17d58817e7dc/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:68:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:67:13-84
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/b4fea61382330635a8c8c67d335b8572/transformed/firebase-auth-23.1.0/AndroidManifest.xml:70:17-109
+meta-data#com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar
+ADDED from [com.google.firebase:firebase-database:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f907d8d726095506a47e0f4d56181888/transformed/firebase-database-21.0.0/AndroidManifest.xml:29:13-31:85
+	android:value
+		ADDED from [com.google.firebase:firebase-database:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f907d8d726095506a47e0f4d56181888/transformed/firebase-database-21.0.0/AndroidManifest.xml:31:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-database:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f907d8d726095506a47e0f4d56181888/transformed/firebase-database-21.0.0/AndroidManifest.xml:30:17-120
+meta-data#com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar
+ADDED from [com.google.firebase:firebase-database:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f907d8d726095506a47e0f4d56181888/transformed/firebase-database-21.0.0/AndroidManifest.xml:32:13-34:85
+	android:value
+		ADDED from [com.google.firebase:firebase-database:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f907d8d726095506a47e0f4d56181888/transformed/firebase-database-21.0.0/AndroidManifest.xml:34:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-database:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/f907d8d726095506a47e0f4d56181888/transformed/firebase-database-21.0.0/AndroidManifest.xml:33:17-109
+service#androidx.credentials.playservices.CredentialProviderMetadataHolder
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:28:13-60
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:25:13-94
+meta-data#androidx.credentials.CREDENTIAL_PROVIDER_KEY
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:29:13-31:104
+	android:value
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:31:17-101
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:30:17-76
+activity#androidx.credentials.playservices.HiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:34:9-41:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:39:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:38:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:36:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:40:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/emobilis/.gradle/caches/9.0.0/transforms/6ba208e91807b0963d685bbc03594393/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:35:13-76
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/emobilis/.gradle/caches/9.0.0/transforms/bc45a243dff2a9bda9e13fdd603cd627/transformed/play-services-auth-20.7.0/AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/emobilis/.gradle/caches/9.0.0/transforms/bc45a243dff2a9bda9e13fdd603cd627/transformed/play-services-auth-20.7.0/AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/emobilis/.gradle/caches/9.0.0/transforms/bc45a243dff2a9bda9e13fdd603cd627/transformed/play-services-auth-20.7.0/AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/emobilis/.gradle/caches/9.0.0/transforms/bc45a243dff2a9bda9e13fdd603cd627/transformed/play-services-auth-20.7.0/AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/emobilis/.gradle/caches/9.0.0/transforms/bc45a243dff2a9bda9e13fdd603cd627/transformed/play-services-auth-20.7.0/AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/emobilis/.gradle/caches/9.0.0/transforms/bc45a243dff2a9bda9e13fdd603cd627/transformed/play-services-auth-20.7.0/AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/emobilis/.gradle/caches/9.0.0/transforms/bc45a243dff2a9bda9e13fdd603cd627/transformed/play-services-auth-20.7.0/AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/emobilis/.gradle/caches/9.0.0/transforms/bc45a243dff2a9bda9e13fdd603cd627/transformed/play-services-auth-20.7.0/AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/emobilis/.gradle/caches/9.0.0/transforms/bc45a243dff2a9bda9e13fdd603cd627/transformed/play-services-auth-20.7.0/AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/emobilis/.gradle/caches/9.0.0/transforms/bc45a243dff2a9bda9e13fdd603cd627/transformed/play-services-auth-20.7.0/AndroidManifest.xml:34:13-89
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.5.1] /home/emobilis/.gradle/caches/9.0.0/transforms/93e2d32738d690dd492a99ae77627a94/transformed/recaptcha-18.5.1/AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.5.1] /home/emobilis/.gradle/caches/9.0.0/transforms/93e2d32738d690dd492a99ae77627a94/transformed/recaptcha-18.5.1/AndroidManifest.xml:9:22-95
+meta-data#com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar
+ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/5f04da818e757588d15d17d58817e7dc/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/5f04da818e757588d15d17d58817e7dc/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/5f04da818e757588d15d17d58817e7dc/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:13:17-116
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/emobilis/.gradle/caches/9.0.0/transforms/518bca51b65be327845c83d85c9f2315/transformed/firebase-common-21.0.0/AndroidManifest.xml:36:17-109
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/8551d97424fe43effe1de01ad8125c22/transformed/play-services-base-18.1.0/AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/8551d97424fe43effe1de01ad8125c22/transformed/play-services-base-18.1.0/AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/8551d97424fe43effe1de01ad8125c22/transformed/play-services-base-18.1.0/AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] /home/emobilis/.gradle/caches/9.0.0/transforms/8551d97424fe43effe1de01ad8125c22/transformed/play-services-base-18.1.0/AndroidManifest.xml:20:19-85
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3308d9201bed557ea78fee037e3824ac/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/23c39c190e94a8540862cd3441735947/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/23c39c190e94a8540862cd3441735947/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/emobilis/.gradle/caches/9.0.0/transforms/ac1d60e58ba49f182cd90ab80520269f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/emobilis/.gradle/caches/9.0.0/transforms/ac1d60e58ba49f182cd90ab80520269f/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3308d9201bed557ea78fee037e3824ac/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3308d9201bed557ea78fee037e3824ac/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3308d9201bed557ea78fee037e3824ac/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3308d9201bed557ea78fee037e3824ac/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3308d9201bed557ea78fee037e3824ac/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3308d9201bed557ea78fee037e3824ac/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/emobilis/.gradle/caches/9.0.0/transforms/3308d9201bed557ea78fee037e3824ac/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/23c39c190e94a8540862cd3441735947/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/23c39c190e94a8540862cd3441735947/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/emobilis/.gradle/caches/9.0.0/transforms/23c39c190e94a8540862cd3441735947/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] /home/emobilis/.gradle/caches/9.0.0/transforms/2e02b918423fd8d7a35bfb3270eb0589/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /home/emobilis/.gradle/caches/9.0.0/transforms/2e02b918423fd8d7a35bfb3270eb0589/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /home/emobilis/.gradle/caches/9.0.0/transforms/2e02b918423fd8d7a35bfb3270eb0589/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:20-65
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/e8aee7de9345169b9296c2ff625f72b9/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/e8aee7de9345169b9296c2ff625f72b9/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/e8aee7de9345169b9296c2ff625f72b9/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:24:13-63
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/8d8bd3ca71a2dbc10714207bdd0c5637/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/8d8bd3ca71a2dbc10714207bdd0c5637/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.6] /home/emobilis/.gradle/caches/9.0.0/transforms/8d8bd3ca71a2dbc10714207bdd0c5637/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/41781e326b34a07308a5eaf1292490be/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/41781e326b34a07308a5eaf1292490be/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/41781e326b34a07308a5eaf1292490be/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+permission#com.jonathan.flavorly.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/41781e326b34a07308a5eaf1292490be/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/41781e326b34a07308a5eaf1292490be/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/41781e326b34a07308a5eaf1292490be/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/41781e326b34a07308a5eaf1292490be/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/41781e326b34a07308a5eaf1292490be/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+uses-permission#com.jonathan.flavorly.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/41781e326b34a07308a5eaf1292490be/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /home/emobilis/.gradle/caches/9.0.0/transforms/41781e326b34a07308a5eaf1292490be/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/emobilis/.gradle/caches/9.0.0/transforms/4701fda0279c59d94ab5760fa20a62cc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+activity#com.google.android.play.core.common.PlayCoreDialogWrapperActivity
+ADDED from [com.google.android.play:core-common:2.0.3] /home/emobilis/.gradle/caches/9.0.0/transforms/da98f551ca2e37ffc9d917e0a727f80b/transformed/core-common-2.0.3/AndroidManifest.xml:14:9-18:65
+	android:stateNotNeeded
+		ADDED from [com.google.android.play:core-common:2.0.3] /home/emobilis/.gradle/caches/9.0.0/transforms/da98f551ca2e37ffc9d917e0a727f80b/transformed/core-common-2.0.3/AndroidManifest.xml:17:13-42
+	android:exported
+		ADDED from [com.google.android.play:core-common:2.0.3] /home/emobilis/.gradle/caches/9.0.0/transforms/da98f551ca2e37ffc9d917e0a727f80b/transformed/core-common-2.0.3/AndroidManifest.xml:16:13-37
+	android:theme
+		ADDED from [com.google.android.play:core-common:2.0.3] /home/emobilis/.gradle/caches/9.0.0/transforms/da98f551ca2e37ffc9d917e0a727f80b/transformed/core-common-2.0.3/AndroidManifest.xml:18:13-62
+	android:name
+		ADDED from [com.google.android.play:core-common:2.0.3] /home/emobilis/.gradle/caches/9.0.0/transforms/da98f551ca2e37ffc9d917e0a727f80b/transformed/core-common-2.0.3/AndroidManifest.xml:15:13-93
